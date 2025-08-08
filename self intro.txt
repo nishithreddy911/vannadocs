@@ -1,0 +1,15 @@
+I’m Panta Nishith Reddy, I began my career as an Associate Software Engineer at Vanna Infotech, where I’ve been working for over two years. During this time, I’ve focused on developing and maintaining Java-based applications using Spring Boot, seamlessly integrating them with front-end frameworks like Angular. 
+
+In my role, I’ve been involved in creating RESTful APIs and implementing security features with Spring Security, My experience includes participating in presentations code reviews and optimizing database queries using MongoDB  
+
+One of my notable projects was for KAB Consultants, where I developed two products which manages the  data of professors from educational institutions 	
+
+KAB-FF(FACULTY FINDER): Which enables the professors  to register and share detailed career information, which is then displayed publicly via customizable dashboards 
+
+KAB CPA	I worked on KAB CPA, designing an application for universities to maintain professors’ professional data, integrating algorithms for scoring and ranking.
+
+I’m passionate about leveraging technology to solve real-world problems
+
+
+What technologies and tools does the team currently use?
+If I'm selected for this position will have the scope to develop the frontend technologies as well ?

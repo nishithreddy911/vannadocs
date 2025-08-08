@@ -1,0 +1,74 @@
+Amazon EC2 (Elastic Compute Cloud)
+Amazon RDS (Relational Database Service)
+AWS Lambda
+Amazon S3 (Simple Storage Service)
+Amazon API Gateway
+AWS DynamoDB
+Amazon CloudFront
+AWS Elastic Beanstalk
+AWS CodeDeploy
+
+
+
+Microservices is a architectureal approach where an entire application is developed into samall small functional units which communicate each other.
+
+
+authentication patterns
+Centralized authentication
+        Centralized authentication service verifies user credentials across all microservices.
+        Simplifies authentication process and ensures consistency.
+        Suitable for enterprise applications with a single sign-on requirement.
+Token-Based Authentication
+	Stateless authentication mechanism where JSON Web Tokens (JWT) are used to verify user identity.
+	Scalable and suitable for distributed systems.
+	Ideal for securing APIs and microservices in a distributed environment.
+OAuth 2.0
+	Is a protocol for sharing user authorization across systems	
+	Authorization framework for granting limited access to resources without sharing credentials.
+	Widely used for third-party authentication and authorization.
+	Enables secure delegation of authorization without sharing user credentials.
+
+
+Role-Based Access Control (RBAC):
+	Access control model based on user roles and permissions.
+	Simplifies management of access rights and privileges.
+	Effective for applications with well-defined user roles and hierarchical access structures.
+Attribute-Based Access Control (ABAC):
+	Granular access control based on attributes such as user attributes, resource attributes, and 				environmental conditions.
+	Provides fine-grained control over access policies.
+	Attribute-Based Access Control: Suited for scenarios requiring dynamic access control based on contextual 		attributes.
+Policy-Based Access Control:
+	Access control model based on predefined policies that determine access decisions.
+	Offers flexibility and extensibility in defining access rules.
+	Policy-Based Access Control: Offers flexibility in defining access policies based on specific business requirements.
+
+
+jwts are stateless and self contained which makes them secure over other types of access tokens 
+     are compact and url safe making them easy to transmit over the network.
+     are light weight tokens that transfer authorization information they don't provide authentication and authorization themselves.
+
+
+where as Oauth 2.0 is an authorization framework used to authenticate users and provide access to protected resources.
+
+authorization server is responsible for issuing accesstokens and IDPs are responsible for authenticating users
+
+
+
+
+Authentication code flow: 
+	It is the most common flow
+	It is used when we want to acces the protected resource on users behalf(with out providing id and password) 
+	when the user requests for the resource the request is sent to IDP upon successfull authentication an authorization code is sent to application the authorizationcode is sent to authorizationserver which validates the code and returns access token using which user can have access to proected resource.
+
+
+Client Credientials flow:
+	This flow is used when the application doesnot access protected resource on behalf of user instead the application needs to access its own protected resources.
+	The application authenticates the user using ClientID and clientSecret and the authorization server returns a accesstoken to the application and the application uses the accesstoken.
+
+
+ResourceOwnerpassword flow:
+	It is the application needs to access the protected resouces but not want to be redirected to the IDP instead the application want to enter the username and password into the application directly the application sends the username and password to the authorization server on successfull verification authorization server returns access key 
+
+
+Implicit flow:
+	when the application requests the authorization server returns the access token in the url the application can use that token to access the protected resource

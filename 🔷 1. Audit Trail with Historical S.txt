@@ -1,0 +1,188 @@
+🔷 1. Audit Trail with Historical Snapshots
+Requirement:
+Design a schema where:
+
+Every change to a record (insert/update/delete) is tracked.
+
+You must query what the entity looked like at any point in time.
+
+The audit log must be query-optimized by user and timestamp.
+
+What it tests:
+
+Temporal tables / versioning patterns
+
+Slowly Changing Dimensions (Type 2)
+
+Trigger-based vs application-level auditing
+
+Partitioning large audit tables
+
+🔷 2. Polymorphic Relationships (aka Single Table Inheritance)
+Requirement:
+Build a system where Payment can be of type Card, UPI, or Cash, each with unique fields. You must:
+
+Query all payments in one place (sorted by date).
+
+Support validation on payment-type-specific fields.
+
+What it tests:
+
+Table-per-hierarchy (TPH) vs table-per-type (TPT) vs table-per-concrete-class (TPC)
+
+Query performance across joins
+
+Null-heavy table optimization
+
+🔷 3. Multi-Tenant System with Flexible Isolation
+Requirement:
+You’re building a SaaS app that supports:
+
+Shared schema (but tenantId on every row)
+
+Isolated schema per tenant (optional, for enterprise plans)
+
+Configurable sharding rules for high-scale tenants
+
+What it tests:
+
+Tenant identification strategies
+
+Shared vs isolated database trade-offs
+
+Dynamic schema resolution
+
+Indexing strategies per tenant
+
+🔷 4. Product Catalog with Complex Variant Modeling
+Requirement:
+Design for a product catalog where:
+
+Products can have variants (e.g., size, color, material).
+
+A SKU exists per unique combination.
+
+Must support filtering (e.g., all red, medium cotton shirts).
+
+What it tests:
+
+EAV (Entity–Attribute–Value) vs Pivot schema
+
+Composite key handling
+
+Flexible filtering (via indexing or materialized views)
+
+Dealing with sparse data
+
+🔷 5. Real-Time Leaderboard with Expiry
+Requirement:
+You must store user scores per game session:
+
+Leaderboards are calculated per game, daily/weekly.
+
+After 90 days, scores expire but remain queryable for audit.
+
+What it tests:
+
+Partitioning by date
+
+Aggregation tables for fast lookups
+
+Expiry and TTL in databases
+
+Cold archive strategies (e.g., historical warehouse)
+
+🔷 6. Notification System with Deduplication Logic
+Requirement:
+You store notifications sent to users. A user shouldn't receive the same type of notification (e.g., REMINDER_EMAIL) more than once every 24 hours.
+
+What it tests:
+
+Composite uniqueness (userId, notificationType, sentDate)
+
+Deduplication via conditional inserts
+
+Time-based query optimization
+
+Using partial indexes
+
+🔷 7. Nested Comments and Replies
+Requirement:
+Design a schema for a blog system:
+
+Each post has comments and replies to comments (unbounded depth).
+
+Must support fetching a comment tree in one go, preserving order.
+
+What it tests:
+
+Adjacency List vs Nested Set vs Closure Table
+
+Recursive queries (CTEs)
+
+Materialized path pattern
+
+Denormalized read models
+
+🔷 8. Consent and Access Ledger (GDPR Compliant)
+Requirement:
+Users must give consent before their data can be used by services.
+
+Consent is field-level, versioned, and time-bound.
+
+Must log every read access to sensitive fields.
+
+What it tests:
+
+Ledger-style design (append-only)
+
+Field-level granularity
+
+Secure audit logs (immutable)
+
+Composite access keys
+
+🔷 9. Booking System with Time Slot Constraints
+Requirement:
+Design for booking gym slots:
+
+Avoid double booking.
+
+Limit number of people per time slot.
+
+Allow dynamic time slot generation (per location & day).
+
+What it tests:
+
+Pessimistic vs optimistic locking
+
+Unique constraints and range validation
+
+Calendar-based modeling
+
+Concurrency-safe booking patterns
+
+🔷 10. Dynamic Form Builder Storage
+Requirement:
+Users can create custom forms (e.g., feedback, surveys) with arbitrary fields. Form responses must be queryable per field.
+
+What it tests:
+
+EAV vs JSONB vs hybrid models
+
+Querying structured data inside semi-structured columns
+
+Form versioning
+
+Indexing on dynamic keys (GIN indexes for JSON)
+
+Bonus Concepts That May Arise
+Read vs Write-optimized schema split (CQRS)
+
+Materialized views for reporting
+
+Handling large volumes of log/event data
+
+Indexing strategies under high write loads
+
+Eventual consistency and compensation logic

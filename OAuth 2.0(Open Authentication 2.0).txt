@@ -1,0 +1,16 @@
+									OAuth 2.0(Open Authentication 2.0)
+
+In traditional approach where client-server interaction where Resource owner provides the credentials to the client
+	* The client has access to no just the required protected resource but to all the resources available.
+	* When the RO needs to revoke the access to particular client he needs to do so by changing the credentials which revokes the access to all other clients as well
+	* The client credentials are plain text(password) which is more vulnerable to memorise or guess.
+	* These credentials can affected by attacks
+
+
+In order to tackle this we have protocol(set of rules) OAuth 2.0
+
+
+When the client requests for the protected resource the request is first sent to the Authorization server(AS) which is then forwarded to the resource owner for the authentication and authorization, upon successful authentication and authorization which returns an authorization grant which is then sent to AS for authentication upon successful authentication an access token is generated which is then sent to client, Using this Access token in authorization client the client can access the protected resource.
+
+
+As a part of development we are developing an application or any application to use custom defined OAuth 2.0 authorization server as its base for authentication and authorization.

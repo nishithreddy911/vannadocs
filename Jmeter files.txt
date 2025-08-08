@@ -1,0 +1,17 @@
+jmeter -n -t "D:\Tools\JMeter\MyJMeterTests\DEV\AdminApplication\VedamAdminTest.jmx" -l "D:\Tools\JMeter\MyJMeterTests\DEV\AdminApplication\results.jtl" -e -o "D:\Tools\JMeter\MyJMeterTests\DEV\AdminApplication\html-report"
+
+
+jmeter -n -t "D:\Tools\JMeter\MyJMeterTests\DEV\ParentApplication\VedamParentTest.jmx" -l "D:\Tools\JMeter\MyJMeterTests\DEV\ParentApplication\results.jtl" -e -o "D:\Tools\JMeter\MyJMeterTests\DEV\ParentApplication\html-report"
+
+
+jmeter -n -t "D:\Tools\JMeter\MyJMeterTests\DEV\TeacherApplication\VedamTeacherTest.jmx" -l "D:\Tools\JMeter\MyJMeterTests\DEV\TeacherApplication\results.jtl" -e -o "D:\Tools\JMeter\MyJMeterTests\DEV\TeacherApplication\html-report"
+
+
+jmeter -n -t "D:\Tools\JMeter\MyJMeterTests\DEV\OpenAPIS\OpenAPITests.jmx" -l "D:\Tools\JMeter\MyJMeterTests\DEV\OpenAPIS\results.jtl" -e -o "D:\Tools\JMeter\MyJMeterTests\DEV\OpenAPIS\html-report"
+
+
+
+jmeter -n -t "D:\Tools\JMeter\MyJMeterTests\PROD\OpenAPIS\OpenAPISProdTests.jmx" -l "D:\Tools\JMeter\MyJMeterTests\PROD\OpenAPIS\results.jtl" -e -o "D:\Tools\JMeter\MyJMeterTests\PROD\OpenAPIS\html-report"
+
+
+jmeter -n -t "D:\Tools\JMeter\MyJMeterTests\Test\Test Plan.jmx" -l "D:\Tools\JMeter\MyJMeterTests\Test\results.jtl" -e -o "D:\Tools\JMeter\MyJMeterTests\Test\html-report"

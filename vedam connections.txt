@@ -1,0 +1,74 @@
+##### MySQL
+################### DataSource Configuration ##########################
+jdbc.driverClassName=com.mysql.cj.jdbc.Driver
+##${VEDAM_JDBC_DRIVER}
+#jdbc.url=jdbc:mysql://node11207-vannadb.mj.milesweb.cloud/vannaeims
+#jdbc.user=root
+#jdbc.pass=IOImkl48649
+jdbc.url=jdbc:mysql://localhost:3306/vanna_eims_dev?&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+##${VEDAM_JDBC_URL_STRING}
+jdbc.user=root
+##${VEDAM_JDBC_USER}
+jdbc.pass=Nishith@000
+##${VEDAM_JDBC_PASSWORD}
+#jdbc.url=jdbc:mysql://localhost:3306/vedamedu_eimsprod?createDatabaseIfNotExist=true
+#jdbc.user=root
+#jdbc.pass=Rb9iMNZ9V5zduFfK
+#init-db=false
+################### Hibernate Configuration ##########################
+hibernate.dialect=org.hibernate.dialect.MySQL8Dialect
+##${VEDAM_HIBERNATE_DIALECT}
+hibernate.show_sql=true
+hibernate.hbm2ddl.auto=validate
+
+####### H2
+#################### DataSource Configuration ##########################
+#jdbc.driverClassName=org.h2.Driver
+#jdbc.url=jdbc:h2:mem:registration_02;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+#jdbc.user=sa
+#jdbc.pass=
+#init-db=false
+#################### Hibernate Configuration ##########################
+#hibernate.dialect=org.hibernate.dialect.H2Dialect
+#hibernate.show_sql=false
+#hibernate.hbm2ddl.auto=create-drop
+
+
+
+
+
+
+
+
+
+
+
+
+#5am every day
+purge.cron.expression=0 0 5 * * ?
+show.academic=true
+year.academic=2024
+sms.allowed=true
+emails.allowed=true
+##server
+server.port=80
+server.servlet.context-path=/eims
+
+APP_ENC_KEY=adhfuihrigh
+AWS_BUCKET_NAME=sfdghdglhgiuhdui
+APP_BASE_URL=dev.vannadev.com
+FIREBASE_URL=https://fcm.googleapis.com/fcm/send
+FIREBASE_KEY=AAAA0TFA7PQ:APA91bGtLSS7pJNEKEL6hAQ4PMTHBFanCJtovxkj-ckqEQ31payfdyngzjWHPFR9FnD0q1uvEctLgydKXDZO2pFkBlDGp7Cd5swf6gjCez8JzQFM7VeuwJhOXefYNs09ryN6ILHSgMjs
+# email properties
+email.user=vedam@gmail.com
+email.pass=vedam123
+email.from=vedam123@gmail.com
+email.host=vedamhost
+email.port=587
+email.protocol=smtp
+email.support=support@vedamedu.com
+##other propertiese
+allow_mobile_debug_login =true
+s3_bucket_url=https://s3.ap-south-1.amazonaws.com/
+google_apis_chart=https://chart.googleapis.com/chart?chs=200x200&chld=M%%7C0&cht=qr&chl=
+google_captcha=https://www.google.com/recaptcha/api/siteverify?secret=%s&response=%s&remoteip=%s

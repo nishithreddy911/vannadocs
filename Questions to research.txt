@@ -1,0 +1,5 @@
+Questions to research
+
+1)Different types of generation types in spring boot DB?
+2)What is exactly happening while creating services and controllers
+3)What is exactly happening while annotating with @transactional and need for @transactionalmanager

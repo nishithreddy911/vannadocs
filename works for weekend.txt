@@ -1,0 +1,19 @@
+Learn more about Patterns with example?
+Need to work with tomcat and deployments and stuff?
+Need to work on kafka?
+Need to work on AUthentication and Authorization?
+Need to work with Microservices architecture?
+Need to work with testcases junit and Mockito?
+Need to work with performance testing(JMETER)?
+
+
+
+
+
+
+
+
+In RESUME
+Kafka
+Session based to JWT
+Jmeter

@@ -1,0 +1,7 @@
+kafka 
+microservices 
+projects 
+Async(threads)
+
+kafka is an opensource, distributed even streaming platform used to building realtime data pipelines and streaming applications.
+Handles large volumes of data in a scalable and fault-tolerant manner. 
